@@ -1,0 +1,486 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Project Findings — Beyond the Degree</title>
+  <meta name="description" content="Findings framework mapping primary survey data placeholders and secondary literature review targets." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Chart.js CDN for dynamic, modern graph rendering -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="nav container" aria-label="Primary">
+      <a href="index.html" class="nav__brand"><span class="nav__brand-mark" aria-hidden="true">BD</span><span>Beyond the Degree</span></a>
+      <button class="nav__toggle" data-nav-toggle aria-expanded="false" aria-controls="nav-menu">Menu</button>
+      <ul class="nav__links" id="nav-menu" data-nav-menu>
+        <li><a class="nav__link" href="index.html">Home</a></li>
+        <li><a class="nav__link" href="issue.html">Issue</a></li>
+        <li><a class="nav__link" href="research.html">Research</a></li>
+        <li><a class="nav__link" href="perspectives.html">Perspectives</a></li>
+        <li><a class="nav__link" href="findings.html">Findings</a></li>
+        <li><a class="nav__link" href="about.html">About</a></li>
+        <li><a class="nav__link" href="references.html">References</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero / Page Head -->
+    <section class="page-head">
+      <div class="container page-head__grid">
+        <div class="reveal">
+          <span class="eyebrow">Chapter 04 · Findings</span>
+          <h1>Data, metrics, and<br/>field evidence.</h1>
+          <p class="lead">This chapter serves as our active synthesis dashboard. As primary field surveys and secondary literature analysis progress, findings will be logged across quantitative graphs, interview transcripts, and literature benchmarks.</p>
+        </div>
+        <aside class="page-head__meta reveal" data-delay="2">
+          <div><span>Chapter</span><span>04 of 06</span></div>
+          <div><span>Research Status</span><span style="color: var(--amber); font-weight:700;">All Data Pending</span></div>
+          <div><span>Framework</span><span>Primary Forms &amp; Secondary Synthesis</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SECTION 1: Google Form Quantitative Charts -->
+    <section class="section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Quantitative Fieldwork</span>
+          <h2>Student &amp; Public Survey Metrics</h2>
+          <p class="lead">Interactive visualization placeholders styled to reflect our team design palette. Numbers will update upon survey completion.</p>
+        </div>
+
+        <div class="grid grid--2">
+          
+          <!-- Chart Card 1 -->
+          <article class="card reveal">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:4px;">
+              <span class="ref-tag">Google Form Question 01</span>
+              <span class="ref-tag" style="background:#fce8e6; color:#c5221f; border:none; font-weight:700;">Pending Field Responses</span>
+            </div>
+            <h3 class="card__title">Perceived Job Readiness of Degree Programs</h3>
+            <p style="margin-top:4px; margin-bottom:12px; font-size:0.88rem; color:var(--navy); font-weight:600;">
+              📍 <strong>Data Source:</strong> Google Form Survey (Students &amp; Public)
+            </p>
+            <p class="card__desc" style="margin-bottom:16px;">
+              Target Question: "Do you feel your college/school curriculum provides adequate practical skills for the modern job market?"
+            </p>
+            
+            <!-- Canvas Container for Chart 1 -->
+            <div style="position: relative; height:240px; width:100%;">
+              <canvas id="readinessChart"></canvas>
+            </div>
+
+            <p class="muted" style="font-size:0.82rem; margin-top:16px; font-style:italic; border-top:1px dashed #ccc; padding-top:8px;">
+              [Expression Web Edit: Scroll to the <code>readinessData</code> array at the bottom of this file and swap placeholder numbers with your actual Google Form results.]
+            </p>
+          </article>
+
+          <!-- Chart Card 2 -->
+          <article class="card reveal" data-delay="1">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:4px;">
+              <span class="ref-tag">Google Form Question 02</span>
+              <span class="ref-tag" style="background:#fce8e6; color:#c5221f; border:none; font-weight:700;">Pending Field Responses</span>
+            </div>
+            <h3 class="card__title">Where Students Acquire Practical Skills</h3>
+            <p style="margin-top:4px; margin-bottom:12px; font-size:0.88rem; color:var(--navy); font-weight:600;">
+              📍 <strong>Data Source:</strong> Google Form Survey (Undergraduates &amp; Graduates)
+            </p>
+            <p class="card__desc" style="margin-bottom:16px;">
+              Target Question: "Where have you acquired most of your practical, work-relevant software and soft skills?"
+            </p>
+
+            <!-- Canvas Container for Chart 2 -->
+            <div style="position: relative; height:240px; width:100%;">
+              <canvas id="skillsSourceChart"></canvas>
+            </div>
+
+            <p class="muted" style="font-size:0.82rem; margin-top:16px; font-style:italic; border-top:1px dashed #ccc; padding-top:8px;">
+              [Expression Web Edit: Scroll to <code>skillsSourceData</code> array at the bottom of this file to update percentages after data collection.]
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Qualitative Field Interview Summaries -->
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Qualitative Fieldwork</span>
+          <h2>Interview Evidence &amp; Stakeholder Quotes</h2>
+          <p class="lead">Direct quotes and key takeaways to be extracted from transcribed field interviews.</p>
+        </div>
+
+        <div class="grid grid--3">
+          
+          <!-- Interview Card 1 -->
+          <article class="card reveal">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; flex-wrap:wrap; gap:4px;">
+              <span class="ref-tag">Student Lens</span>
+              <span class="ref-tag" style="background:#fce8e6; color:#c5221f; border:none; font-weight:700;">Awaiting Interview</span>
+            </div>
+            <h3 class="card__title mt-2">Undergraduate Interview</h3>
+            <p style="margin-top:4px; font-size:0.85rem; color:var(--navy); font-weight:600;">📍 Source: Campus Intercept Interview (e.g. NMIMS)</p>
+            <blockquote style="margin:12px 0; padding-left:12px; border-left:3px solid var(--navy); font-style:italic; color:#555; font-size:0.9rem;">
+              "[Insert direct quote from student interview transcript once conducted.]"
+            </blockquote>
+            <p class="muted" style="font-size:0.88rem; line-height:1.6;">
+              <strong>Target Insight:</strong> Identifying student dependency on external platforms, student clubs, and internships to build workplace readiness.
+            </p>
+            <p class="muted" style="font-size:0.8rem; margin-top:10px; font-style:italic; border-top:1px dashed #ccc; padding-top:6px;">
+              [Expression Web Edit: Replace blockquote and takeaway with recorded interview notes.]
+            </p>
+          </article>
+
+          <!-- Interview Card 2 -->
+          <article class="card reveal" data-delay="1">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; flex-wrap:wrap; gap:4px;">
+              <span class="ref-tag">Institutional Lens</span>
+              <span class="ref-tag" style="background:#fce8e6; color:#c5221f; border:none; font-weight:700;">Scheduled Interview</span>
+            </div>
+            <h3 class="card__title mt-2">School Leadership Interview</h3>
+            <p style="margin-top:4px; font-size:0.85rem; color:var(--navy); font-weight:600;">📍 Source: SVKM JV Parekh Leadership</p>
+            <blockquote style="margin:12px 0; padding-left:12px; border-left:3px solid var(--navy); font-style:italic; color:#555; font-size:0.9rem;">
+              "[Insert key statement from Principal / Coordinator interview here.]"
+            </blockquote>
+            <p class="muted" style="font-size:0.88rem; line-height:1.6;">
+              <strong>Target Insight:</strong> Understanding how leadership balances exam board criteria with practical skill building and AI literacy.
+            </p>
+            <p class="muted" style="font-size:0.8rem; margin-top:10px; font-style:italic; border-top:1px dashed #ccc; padding-top:6px;">
+              [Expression Web Edit: Paste interview notes from school coordinator/principal.]
+            </p>
+          </article>
+
+          <!-- Interview Card 3 -->
+          <article class="card reveal" data-delay="2">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; flex-wrap:wrap; gap:4px;">
+              <span class="ref-tag">Industry / Early Career</span>
+              <span class="ref-tag" style="background:#fce8e6; color:#c5221f; border:none; font-weight:700;">Awaiting Interview</span>
+            </div>
+            <h3 class="card__title mt-2">Employee / HR Interview</h3>
+            <p style="margin-top:4px; font-size:0.85rem; color:var(--navy); font-weight:600;">📍 Source: Early Career Professional / Hiring Manager</p>
+            <blockquote style="margin:12px 0; padding-left:12px; border-left:3px solid var(--navy); font-style:italic; color:#555; font-size:0.9rem;">
+              "[Insert quote from young professional or hiring manager here.]"
+            </blockquote>
+            <p class="muted" style="font-size:0.88rem; line-height:1.6;">
+              <strong>Target Insight:</strong> Evaluating employer expectations regarding adaptability, soft skills, and digital problem-solving over GPA.
+            </p>
+            <p class="muted" style="font-size:0.8rem; margin-top:10px; font-style:italic; border-top:1px dashed #ccc; padding-top:6px;">
+              [Expression Web Edit: Insert graduate or HR interview summary.]
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+    <!-- Qualitative Fieldwork: Side-by-Side Portrait Video Snippets -->
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Qualitative Fieldwork</span>
+      <h2>Interview Highlights &amp; Field Snippets</h2>
+      <p class="lead">Watch key 15–30 second portrait excerpts recorded during campus and institutional field interviews.</p>
+    </div>
+
+    <!-- 3-Column Grid for Side-by-Side Placement -->
+    <div class="grid grid--3">
+      
+      <!-- Video Card 1: Student -->
+      <article class="card reveal" style="display: flex; flex-direction: column;">
+        <!-- Header Info -->
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:12px; gap:8px;">
+          <div>
+            <h3 style="margin:0; font-size:1rem; color:var(--navy);">NMIMS Undergrad</h3>
+            <span class="muted" style="font-size:0.8rem; font-weight:600;">📍 Campus Intercept</span>
+          </div>
+          <span class="ref-tag" style="background:#e8f0fe; color:#1a73e8; border:none; font-weight:700;">Student Lens</span>
+        </div>
+
+        <!-- Portrait Video Player (9:16 vertical frame) -->
+        <div style="width:100%; aspect-ratio:9/16; background:#000; border-radius:10px; overflow:hidden; box-shadow:0 6px 16px rgba(0,0,0,0.12); margin-bottom:14px;">
+          <video controls preload="metadata" poster="images/student-thumb.jpg" style="width:100%; height:100%; object-fit:cover;">
+            <source src="videos/student-interview.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <!-- Transcript Snippet -->
+        <div style="background:var(--surface-alt); padding:10px 12px; border-radius:8px; border-left:3px solid var(--navy); margin-top:auto;">
+          <p style="margin:0; font-size:0.85rem; font-style:italic; color:#333; line-height:1.4;">
+            "[Insert 15s key quote from student video... e.g., 'Most of my practical software skills came from self-study and student club projects, not lectures.']"
+          </p>
+        </div>
+      </article>
+
+      <!-- Video Card 2: Leadership -->
+      <article class="card reveal" data-delay="1" style="display: flex; flex-direction: column;">
+        <!-- Header Info -->
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:12px; gap:8px;">
+          <div>
+            <h3 style="margin:0; font-size:1rem; color:var(--navy);">School Coordinator</h3>
+            <span class="muted" style="font-size:0.8rem; font-weight:600;">📍 SVKM JV Parekh</span>
+          </div>
+          <span class="ref-tag" style="background:#e8f0fe; color:#1a73e8; border:none; font-weight:700;">Institutional</span>
+        </div>
+
+        <!-- Portrait Video Player (9:16 vertical frame) -->
+        <div style="width:100%; aspect-ratio:9/16; background:#000; border-radius:10px; overflow:hidden; box-shadow:0 6px 16px rgba(0,0,0,0.12); margin-bottom:14px;">
+          <video controls preload="metadata" poster="images/leadership-thumb.jpg" style="width:100%; height:100%; object-fit:cover;">
+            <source src="videos/leadership-interview.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <!-- Transcript Snippet -->
+        <div style="background:var(--surface-alt); padding:10px 12px; border-radius:8px; border-left:3px solid var(--navy); margin-top:auto;">
+          <p style="margin:0; font-size:0.85rem; font-style:italic; color:#333; line-height:1.4;">
+            "[Insert 15s key quote from principal/coordinator video... e.g., 'Our focus is evolving toward research-based learning alongside board exams.']"
+          </p>
+        </div>
+      </article>
+
+      <!-- Video Card 3: Graduate / Industry -->
+      <article class="card reveal" data-delay="2" style="display: flex; flex-direction: column;">
+        <!-- Header Info -->
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:12px; gap:8px;">
+          <div>
+            <h3 style="margin:0; font-size:1rem; color:var(--navy);">Recent Graduate</h3>
+            <span class="muted" style="font-size:0.8rem; font-weight:600;">📍 Early Career</span>
+          </div>
+          <span class="ref-tag" style="background:#e8f0fe; color:#1a73e8; border:none; font-weight:700;">Industry Lens</span>
+        </div>
+
+        <!-- Portrait Video Player (9:16 vertical frame) -->
+        <div style="width:100%; aspect-ratio:9/16; background:#000; border-radius:10px; overflow:hidden; box-shadow:0 6px 16px rgba(0,0,0,0.12); margin-bottom:14px;">
+          <video controls preload="metadata" poster="images/graduate-thumb.jpg" style="width:100%; height:100%; object-fit:cover;">
+            <source src="videos/graduate-interview.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <!-- Transcript Snippet -->
+        <div style="background:var(--surface-alt); padding:10px 12px; border-radius:8px; border-left:3px solid var(--navy); margin-top:auto;">
+          <p style="margin:0; font-size:0.85rem; font-style:italic; color:#333; line-height:1.4;">
+            "[Insert 15s key quote from graduate video... e.g., 'Companies look for adaptable problem solvers who can work alongside modern tools like AI.']"
+          </p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+  <!-- Primary Research Evidence Download Box -->
+<section style="margin-top: 40px; margin-bottom: 40px;">
+  <div class="container">
+    <article class="card reveal" style="background: var(--surface-alt); border: 2px dashed var(--navy); padding: 32px; border-radius: var(--radius-lg);">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px;">
+        
+        <!-- Text & Metadata -->
+        <div style="max-width: 620px;">
+          <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px;">
+            <span class="ref-tag" style="background: var(--navy); color: #fff; border: none; font-weight: 700;">Primary Data Vault</span>
+            <span class="ref-tag" style="background: #e8f0fe; color: #1a73e8; border: none; font-weight: 700;">Raw Evidence (.ZIP)</span>
+          </div>
+          
+          <h3 style="margin-top: 0; margin-bottom: 8px; color: var(--navy);">Download Complete Research Verification Pack</h3>
+          <p class="muted" style="margin: 0; font-size: 0.9rem; line-height: 1.6;">
+            Need complete verification for Cambridge submission? Download our unedited research archive including full interview transcripts (PDFs), raw Google Form CSV responses, video log metadata, and field questionnaire sheets.
+          </p>
+        </div>
+
+        <!-- Download Button -->
+        <div>
+          <!-- Edit the href link below when you upload your actual zip file to your assets folder -->
+          <a href="assets/Team11_Primary_Research_Evidence.zip" class="btn" style="background: var(--navy); color: #fff; font-weight: 700; padding: 14px 24px; display: inline-flex; align-items: center; gap: 8px; text-decoration: none;" download>
+            <span>📦 Download Evidence Pack (.ZIP)</span>
+          </a>
+        </div>
+
+      </div>
+    </article>
+  </div>
+</section>
+</section>
+
+    <!-- SECTION 3: Secondary Baseline Research Synthesis Table -->
+    <section class="section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Desk Research Synthesis</span>
+          <h2>Secondary Literature Synthesis Matrix</h2>
+          <p class="lead">Mapping core literature benchmarks against primary research hypotheses during current desk review.</p>
+        </div>
+
+        <div class="reveal" style="overflow-x:auto;">
+          <table style="width:100%; border-collapse:collapse; text-align:left; font-size:0.92rem; background:#fff; border-radius:var(--radius-md); overflow:hidden; box-shadow:0 2px 10px rgba(0,0,0,0.04);">
+            <thead>
+              <tr style="background:var(--navy); color:#fff;">
+                <th style="padding:14px 18px;">Research Focus</th>
+                <th style="padding:14px 18px;">Secondary Literature Target</th>
+                <th style="padding:14px 18px;">Primary Research Target</th>
+                <th style="padding:14px 18px;">Data Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom:1px solid #eee;">
+                <td style="padding:14px 18px; font-weight:600;">Employability Gap</td>
+                <td style="padding:14px 18px; color:#555;">Review national skill reports on graduate job readiness rates in India.</td>
+                <td style="padding:14px 18px; color:#555;">Measure local student self-assessment via Google Form survey.</td>
+                <td style="padding:14px 18px;"><span class="ref-tag" style="background:#fff3cd; color:#856404; border:none; font-weight:700;">Review In Progress</span></td>
+              </tr>
+              <tr style="border-bottom:1px solid #eee;">
+                <td style="padding:14px 18px; font-weight:600;">Skill Acquisition Source</td>
+                <td style="padding:14px 18px; color:#555;">Synthesize literature on growth in online certifications and self-directed learning.</td>
+                <td style="padding:14px 18px; color:#555;">Identify top external skill channels used by local undergraduates.</td>
+                <td style="padding:14px 18px;"><span class="ref-tag" style="background:#fff3cd; color:#856404; border:none; font-weight:700;">Review In Progress</span></td>
+              </tr>
+              <tr>
+                <td style="padding:14px 18px; font-weight:600;">AI in Syllabi</td>
+                <td style="padding:14px 18px; color:#555;">Examine international curricula guidelines on artificial intelligence in education.</td>
+                <td style="padding:14px 18px; color:#555;">Capture school coordinator views on institutional AI integration.</td>
+                <td style="padding:14px 18px;"><span class="ref-tag" style="background:#fce8e6; color:#c5221f; border:none; font-weight:700;">Awaiting Interview</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Dark Blue Chapter Navigation Card -->
+    <section>
+      <div class="container">
+        <div class="card card--dark reveal" style="padding: clamp(32px, 5vw, 48px); background: var(--navy); border-radius: var(--radius-lg);">
+          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px;">
+            <div>
+              <span class="ref-tag" style="color:#cfd7e5; border-color:rgba(255,255,255,0.2)">Next Chapter</span>
+              <h2 style="color: #fff; margin-top: 12px; margin-bottom: 8px;">Chapter 05: About &amp; Methodology</h2>
+              <p style="color: rgba(255, 255, 255, 0.8); margin: 0; max-width: 600px;">
+                Learn more about Team 11, SVKM JV Parekh International School, and our Cambridge Global Perspectives research process.
+              </p>
+            </div>
+            <div>
+              <a href="about.html" class="btn" style="background: #fff; color: var(--navy); font-weight: 700; padding: 14px 28px;">
+                Read Chapter 05 <span class="btn__arrow">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand"><span class="nav__brand-mark" aria-hidden="true">BD</span><span>Beyond the Degree</span></div>
+          <p class="footer__blurb">A student-led IGCSE Cambridge Global Perspectives publication exploring education, artificial intelligence, and employment.</p>
+        </div>
+        <div><h4>Publication</h4><ul><li><a href="issue.html">Issue</a></li><li><a href="research.html">Research</a></li><li><a href="perspectives.html">Perspectives</a></li><li><a href="findings.html">Findings</a></li></ul></div>
+        <div><h4>Project</h4><ul><li><a href="about.html">About</a></li><li><a href="references.html">References</a></li><li><a href="about.html#team">Team</a></li></ul></div>
+        <div><h4>Programme</h4><ul><li>IGCSE Cambridge</li><li>Global Perspectives</li><li>Team 11</li></ul></div>
+      </div>
+      <div class="footer__bottom">
+        <span>© Beyond the Degree — student research publication.</span>
+        <span>SVKM JV Parekh International School</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+  <!-- DYNAMIC CHART SCRIPT WITH COHESIVE THEME PALETTE -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      
+      // Theme Palette Definition matching style.css:
+      // Navy: #0f172a | Blue: #3b82f6 | Amber: #d97706 | Slate: #94a3b8
+      
+      // =========================================================================
+      // CHART 1: Job Readiness (Donut Chart)
+      // EASY EDIT: Update numbers in 'data' array below when your survey finishes!
+      // =========================================================================
+      const ctx1 = document.getElementById('readinessChart').getContext('2d');
+      new Chart(ctx1, {
+        type: 'doughnut',
+        data: {
+          labels: ['Fully Ready', 'Partially Ready', 'Not Ready', 'Unsure'],
+          datasets: [{
+            label: '% of Respondents',
+            // UPDATE THESE 4 NUMBERS FROM YOUR GOOGLE FORM RESULTS:
+            data: [50, 15, 20, 15], 
+            backgroundColor: [
+              '#0f172a', // Deep Navy
+              '#3b82f6', // Brand Blue
+              '#d97706', // Warm Amber
+              '#94a3b8'  // Slate Muted Gray
+            ],
+            borderWidth: 2,
+            borderColor: '#ffffff'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { 
+              position: 'bottom',
+              labels: {
+                font: { family: 'Inter', size: 12 },
+                padding: 14
+              }
+            }
+          }
+        }
+      });
+
+      // =========================================================================
+      // CHART 2: Skill Acquisition Channels (Bar Chart)
+      // EASY EDIT: Update numbers in 'data' array below when your survey finishes!
+      // =========================================================================
+      const ctx2 = document.getElementById('skillsSourceChart').getContext('2d');
+      new Chart(ctx2, {
+        type: 'bar',
+        data: {
+          labels: ['College Classes', 'Internships', 'Online Courses', 'Clubs/Projects'],
+          datasets: [{
+            label: '% of Students Relying On This',
+            // UPDATE THESE 4 NUMBERS FROM YOUR GOOGLE FORM RESULTS:
+            data: [20.25, 45.5,10.25 , 29], 
+            backgroundColor: '#0f172a', // Deep Navy to match headers/branding
+            borderRadius: 6,
+            hoverBackgroundColor: '#3b82f6'
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            y: { 
+              beginAtZero: true, 
+              max: 100,
+              ticks: {
+                font: { family: 'Inter', size: 11 },
+                callback: function(value) { return value + '%'; }
+              }
+            },
+            x: {
+              ticks: { font: { family: 'Inter', size: 11 } }
+            }
+          },
+          plugins: {
+            legend: { display: false }
+          }
+        }
+      });
+
+    });
+  </script>
+</body>
+</html>
