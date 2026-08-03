@@ -1,4 +1,5 @@
-﻿<!doctype html>
+
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
@@ -47,69 +48,178 @@
     </section>
 
     <!-- SECTION 1: Google Form Quantitative Charts -->
-    <section class="section-alt">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Quantitative Fieldwork</span>
-          <h2>Student &amp; Public Survey Metrics</h2>
-          <p class="lead">Interactive visualization placeholders styled to reflect our team design palette. Numbers will update upon survey completion.</p>
-        </div>
+<!-- MAIN FINDINGS CONTAINER -->
+        <section class="section-alt" style="padding: 48px 0;">
+          <div class="container" style="max-width: 900px; margin: 0 auto;">
 
-        <div class="grid grid--2">
-          
-          <!-- Chart Card 1 -->
-          <article class="card reveal">
-            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:4px;">
-              <span class="ref-tag">Google Form Question 01</span>
-              <span class="ref-tag" style="background:#fce8e6; color:#c5221f; border:none; font-weight:700;">Pending Field Responses</span>
-            </div>
-            <h3 class="card__title">Perceived Job Readiness of Degree Programs</h3>
-            <p style="margin-top:4px; margin-bottom:12px; font-size:0.88rem; color:var(--navy); font-weight:600;">
-              📍 <strong>Data Source:</strong> Google Form Survey (Students &amp; Public)
-            </p>
-            <p class="card__desc" style="margin-bottom:16px;">
-              Target Question: "Do you feel your college/school curriculum provides adequate practical skills for the modern job market?"
-            </p>
-            
-            <!-- Canvas Container for Chart 1 -->
-            <div style="position: relative; height:240px; width:100%;">
-              <canvas id="readinessChart"></canvas>
+            <!-- SECTION HEADER -->
+            <div class="section-head reveal" style="text-align: center; margin-bottom: 48px;">
+              <span class="eyebrow" style="letter-spacing: 0.05em; text-transform: uppercase; font-weight: 700; color: #3b82f6;">Multi-Perspective Fieldwork Synthesis</span>
+              <h2 style="font-size: 2rem; color: var(--navy); margin-top: 8px;">Triangulated Research Findings</h2>
+              <p class="lead" style="max-width: 680px; margin: 12px auto 0 auto; color: #64748b;">
+                Analysis of primary field evidence (N=20 survey responses + field interviews) organized across three distinct stakeholder perspectives.
+              </p>
             </div>
 
-            <p class="muted" style="font-size:0.82rem; margin-top:16px; font-style:italic; border-top:1px dashed #ccc; padding-top:8px;">
-              [Expression Web Edit: Scroll to the <code>readinessData</code> array at the bottom of this file and swap placeholder numbers with your actual Google Form results.]
-            </p>
-          </article>
 
-          <!-- Chart Card 2 -->
-          <article class="card reveal" data-delay="1">
-            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:4px;">
-              <span class="ref-tag">Google Form Question 02</span>
-              <span class="ref-tag" style="background:#fce8e6; color:#c5221f; border:none; font-weight:700;">Pending Field Responses</span>
+            <!-- =================================================================== -->
+            <!-- PERSPECTIVE 01: THE EMPLOYER & INDUSTRY LENS                       -->
+            <!-- =================================================================== -->
+            <div style="margin-bottom: 64px;">
+              
+              <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 24px; padding-bottom: 12px; border-bottom: 2px solid #e2e8f0;">
+                <span style="background: #0f172a; color: #ffffff; padding: 6px 14px; border-radius: 6px; font-weight: 800; font-size: 0.82rem; letter-spacing: 0.04em;">PERSPECTIVE 01</span>
+                <div>
+                  <h3 style="margin: 0; font-size: 1.3rem; color: var(--navy);">The Employer &amp; Industry Lens</h3>
+                  <p style="margin: 2px 0 0 0; font-size: 0.85rem; color: #64748b;">Data Source: Hiring managers, business owners, and working professionals (75% of respondents).</p>
+                </div>
+              </div>
+
+              <div style="display: flex; flex-direction: column; gap: 32px;">
+
+                <!-- CHART 1.1: Hiring Priorities -->
+                <article class="card reveal" style="padding: 32px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; box-shadow: 0 4px 20px rgba(15, 23, 42, 0.03);">
+                  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; flex-wrap: wrap; gap: 8px;">
+                    <span style="background: #f1f5f9; color: #0f172a; padding: 4px 12px; border-radius: 6px; font-weight: 700; font-size: 0.75rem;">EMPLOYER PRIORITIES</span>
+                    <span style="background: #f0f9ff; color: #0284c7; padding: 4px 12px; border-radius: 6px; font-weight: 600; font-size: 0.78rem;">Entry-Level Hiring</span>
+                  </div>
+
+                  <h4 style="font-size: 1.15rem; font-weight: 700; color: var(--navy); margin: 0 0 6px 0;">Primary Factors for Securing First Job</h4>
+                  <p style="font-size: 0.88rem; color: #64748b; margin: 0 0 20px 0;">Percentage of employers/professionals selecting attributes in their top 3 hiring requirements.</p>
+
+                  <div style="position: relative; height: 220px; width: 100%;">
+                    <canvas id="hiringFactorsChart"></canvas>
+                  </div>
+
+                  <div style="margin-top: 20px; padding: 14px 18px; background: #f8fafc; border-left: 4px solid #0f172a; border-radius: 0 8px 8px 0;">
+                    <p style="margin: 0; font-size: 0.85rem; color: #334155; line-height: 1.5;">
+                      <strong style="color: #0f172a;">Employer Perspective Takeaway:</strong> Formal degree qualifications serve as an initial resume filter (90%), but communication skills (75%), digital fluency (35%), and professional networking (35%) govern actual hiring decisions.
+                    </p>
+                  </div>
+                </article>
+
+                <!-- CHART 1.2: Skill Deficits -->
+                <article class="card reveal" style="padding: 32px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; box-shadow: 0 4px 20px rgba(15, 23, 42, 0.03);">
+                  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; flex-wrap: wrap; gap: 8px;">
+                    <span style="background: #fef3c7; color: #92400e; padding: 4px 12px; border-radius: 6px; font-weight: 700; font-size: 0.75rem;">WORKPLACE DEFICITS</span>
+                    <span style="background: #f0f9ff; color: #0284c7; padding: 4px 12px; border-radius: 6px; font-weight: 600; font-size: 0.78rem;">Graduate Capability</span>
+                  </div>
+
+                  <h4 style="font-size: 1.15rem; font-weight: 700; color: var(--navy); margin: 0 0 6px 0;">Most Common Skills Lacking in Early-Career Hires</h4>
+                  <p style="font-size: 0.88rem; color: #64748b; margin: 0 0 20px 0;">Competency gaps observed by employers when young candidates enter employment.</p>
+
+                  <div style="position: relative; height: 250px; width: 100%;">
+                    <canvas id="skillsGapChart"></canvas>
+                  </div>
+
+                  <div style="margin-top: 20px; padding: 14px 18px; background: #f8fafc; border-left: 4px solid #3b82f6; border-radius: 0 8px 8px 0;">
+                    <p style="margin: 0; font-size: 0.85rem; color: #334155; line-height: 1.5;">
+                      <strong style="color: #0f172a;">Employer Perspective Takeaway:</strong> Industry leaders express greater dissatisfaction with soft skills than technical knowledge: 65% report a deficit in professional workplace behavior, 60% cite weak communication, and 55% note poor adaptability.
+                    </p>
+                  </div>
+                </article>
+
+                <!-- CHART 1.3: Degree vs Experience -->
+                <article class="card reveal" style="padding: 32px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; box-shadow: 0 4px 20px rgba(15, 23, 42, 0.03);">
+                  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; flex-wrap: wrap; gap: 8px;">
+                    <span style="background: #f1f5f9; color: #0f172a; padding: 4px 12px; border-radius: 6px; font-weight: 700; font-size: 0.75rem;">DEGREE VS SKILLS</span>
+                    <span style="background: #f0f9ff; color: #0284c7; padding: 4px 12px; border-radius: 6px; font-weight: 600; font-size: 0.78rem;">Valuation Gap</span>
+                  </div>
+
+                  <h4 style="font-size: 1.15rem; font-weight: 700; color: var(--navy); margin: 0 0 6px 0;">Practical Experience vs. Academic Qualifications Rating</h4>
+                  <p style="font-size: 0.88rem; color: #64748b; margin: 0 0 20px 0;">Respondent importance ratings assigned on a 1 (Low) to 5 (Critical) scale.</p>
+
+                  <div style="position: relative; height: 220px; width: 100%;">
+                    <canvas id="academicVsPracticalChart"></canvas>
+                  </div>
+
+                  <div style="margin-top: 20px; padding: 14px 18px; background: #f8fafc; border-left: 4px solid #0f172a; border-radius: 0 8px 8px 0;">
+                    <p style="margin: 0; font-size: 0.85rem; color: #334155; line-height: 1.5;">
+                      <strong style="color: #0f172a;">Employer Perspective Takeaway:</strong> 65% of working respondents rate practical experience as 5/5 Critical for workplace success, whereas only 30% assign the same critical rating to academic degree qualifications.
+                    </p>
+                  </div>
+                </article>
+
+              </div>
             </div>
-            <h3 class="card__title">Where Students Acquire Practical Skills</h3>
-            <p style="margin-top:4px; margin-bottom:12px; font-size:0.88rem; color:var(--navy); font-weight:600;">
-              📍 <strong>Data Source:</strong> Google Form Survey (Undergraduates &amp; Graduates)
-            </p>
-            <p class="card__desc" style="margin-bottom:16px;">
-              Target Question: "Where have you acquired most of your practical, work-relevant software and soft skills?"
-            </p>
 
-            <!-- Canvas Container for Chart 2 -->
-            <div style="position: relative; height:240px; width:100%;">
-              <canvas id="skillsSourceChart"></canvas>
+
+            <!-- =================================================================== -->
+            <!-- PERSPECTIVE 02: THE SOCIAL & INSTITUTIONAL LENS                     -->
+            <!-- =================================================================== -->
+            <div style="margin-bottom: 64px;">
+              
+              <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 24px; padding-bottom: 12px; border-bottom: 2px solid #e2e8f0;">
+                <span style="background: #d97706; color: #ffffff; padding: 6px 14px; border-radius: 6px; font-weight: 800; font-size: 0.82rem; letter-spacing: 0.04em;">PERSPECTIVE 02</span>
+                <div>
+                  <h3 style="margin: 0; font-size: 1.3rem; color: var(--navy);">The Social &amp; Institutional Lens</h3>
+                  <p style="margin: 2px 0 0 0; font-size: 0.85rem; color: #64748b;">Data Source: Parent attitudes, institutional expectations, and public consensus on educational bias.</p>
+                </div>
+              </div>
+
+              <!-- CHART 2.1: Systemic Pressures -->
+              <article class="card reveal" style="padding: 32px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; box-shadow: 0 4px 20px rgba(15, 23, 42, 0.03);">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; flex-wrap: wrap; gap: 8px;">
+                  <span style="background: #fef3c7; color: #92400e; padding: 4px 12px; border-radius: 6px; font-weight: 700; font-size: 0.75rem;">SYSTEMIC BIAS</span>
+                  <span style="background: #f0f9ff; color: #0284c7; padding: 4px 12px; border-radius: 6px; font-weight: 600; font-size: 0.78rem;">Public Perception</span>
+                </div>
+
+                <h4 style="font-size: 1.15rem; font-weight: 700; color: var(--navy); margin: 0 0 6px 0;">Social Expectations, Exam Mark Bias, &amp; Vocational Stigma</h4>
+                <p style="font-size: 0.88rem; color: #64748b; margin: 0 0 20px 0;">Public agreement regarding family expectations and educational system biases.</p>
+
+                <div style="position: relative; height: 210px; width: 100%;">
+                  <canvas id="socialPressuresChart"></canvas>
+                </div>
+
+                <div style="margin-top: 20px; padding: 14px 18px; background: #f8fafc; border-left: 4px solid #d97706; border-radius: 0 8px 8px 0;">
+                  <p style="margin: 0; font-size: 0.85rem; color: #334155; line-height: 1.5;">
+                    <strong style="color: #0f172a;">Institutional Perspective Takeaway:</strong> 65% confirm family expectations remain the driving force in student choices. Concurrently, 60% agree that educational systems overemphasize board exam marks at the expense of practical skill building, while 50% acknowledge ongoing social stigma surrounding vocational technical careers.
+                  </p>
+                </div>
+              </article>
             </div>
 
-            <p class="muted" style="font-size:0.82rem; margin-top:16px; font-style:italic; border-top:1px dashed #ccc; padding-top:8px;">
-              [Expression Web Edit: Scroll to <code>skillsSourceData</code> array at the bottom of this file to update percentages after data collection.]
-            </p>
-          </article>
 
-        </div>
-      </div>
-    </section>
+            <!-- =================================================================== -->
+            <!-- PERSPECTIVE 03: THE STUDENT & FUTURE-OF-WORK LENS                   -->
+            <!-- =================================================================== -->
+            <div>
+              
+              <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 24px; padding-bottom: 12px; border-bottom: 2px solid #e2e8f0;">
+                <span style="background: #2563eb; color: #ffffff; padding: 6px 14px; border-radius: 6px; font-weight: 800; font-size: 0.82rem; letter-spacing: 0.04em;">PERSPECTIVE 03</span>
+                <div>
+                  <h3 style="margin: 0; font-size: 1.3rem; color: var(--navy);">The Student &amp; Future-of-Work Lens</h3>
+                  <p style="margin: 2px 0 0 0; font-size: 0.85rem; color: #64748b;">Data Source: Youth career outlook, student field interviews, and AI disruption expectations.</p>
+                </div>
+              </div>
 
-    <!-- SECTION 2: Qualitative Field Interview Summaries -->
+              <!-- CHART 3.1: AI Disruption -->
+              <article class="card reveal" style="padding: 32px; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; box-shadow: 0 4px 20px rgba(15, 23, 42, 0.03);">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; flex-wrap: wrap; gap: 8px;">
+                  <span style="background: #e0f2fe; color: #0369a1; padding: 4px 12px; border-radius: 6px; font-weight: 700; font-size: 0.75rem;">AI &amp; AUTOMATION</span>
+                  <span style="background: #f0f9ff; color: #0284c7; padding: 4px 12px; border-radius: 6px; font-weight: 600; font-size: 0.78rem;">Future Outlook</span>
+                </div>
+
+                <h4 style="font-size: 1.15rem; font-weight: 700; color: var(--navy); margin: 0 0 6px 0;">Anticipated Impact of AI on Entry-Level Employment</h4>
+                <p style="font-size: 0.88rem; color: #64748b; margin: 0 0 20px 0;">Perceived degree of job market change driven by artificial intelligence.</p>
+
+                <div style="position: relative; height: 230px; width: 100%;">
+                  <canvas id="aiDisruptionChart"></canvas>
+                </div>
+
+                <div style="margin-top: 20px; padding: 14px 18px; background: #f8fafc; border-left: 4px solid #2563eb; border-radius: 0 8px 8px 0;">
+                  <p style="margin: 0; font-size: 0.85rem; color: #334155; line-height: 1.5;">
+                    <strong style="color: #0f172a;">Student &amp; Future Outlook Takeaway:</strong> 75% of respondents anticipate high or transformational AI disruption. Qualitative survey entries strongly emphasize that schools must adapt by embedding practical AI literacy, project-based experiential learning, and critical thinking over static textbook learning.
+                  </p>
+                </div>
+              </article>
+            </div>
+
+          </div>
+        </section>
+        
+        
+        <!-- SECTION 2: Qualitative Field Interview Summaries -->
     <section>
       <div class="container">
         <div class="section-head reveal">
@@ -297,9 +407,10 @@
         <!-- Download Button -->
         <div>
           <!-- Edit the href link below when you upload your actual zip file to your assets folder -->
-          <a href="assets/Team11_Primary_Research_Evidence.zip" class="btn" style="background: var(--navy); color: #fff; font-weight: 700; padding: 14px 24px; display: inline-flex; align-items: center; gap: 8px; text-decoration: none;" download>
-            <span>📦 Download Evidence Pack (.ZIP)</span>
-          </a>
+          <!-- Google Drive Evidence Vault Link -->
+<a href="https://drive.google.com/drive/folders/1fDompLbwRH_RRFyQKIL9oMwrzhTh45rZ" class="btn" style="background: var(--navy); color: #fff; font-weight: 700; padding: 14px 24px; display: inline-flex; align-items: center; gap: 8px; text-decoration: none;" target="_blank">
+  <span>📦 Open Live Evidence Vault (Google Drive) ↗</span>
+</a>         
         </div>
 
       </div>
@@ -392,95 +503,10 @@
       </div>
     </div>
   </footer>
-
-  <script src="script.js"></script>
-
-  <!-- DYNAMIC CHART SCRIPT WITH COHESIVE THEME PALETTE -->
-  <script>
-    document.addEventListener('DOMContentLoaded', function() {
-      
-      // Theme Palette Definition matching style.css:
-      // Navy: #0f172a | Blue: #3b82f6 | Amber: #d97706 | Slate: #94a3b8
-      
-      // =========================================================================
-      // CHART 1: Job Readiness (Donut Chart)
-      // EASY EDIT: Update numbers in 'data' array below when your survey finishes!
-      // =========================================================================
-      const ctx1 = document.getElementById('readinessChart').getContext('2d');
-      new Chart(ctx1, {
-        type: 'doughnut',
-        data: {
-          labels: ['Fully Ready', 'Partially Ready', 'Not Ready', 'Unsure'],
-          datasets: [{
-            label: '% of Respondents',
-            // UPDATE THESE 4 NUMBERS FROM YOUR GOOGLE FORM RESULTS:
-            data: [50, 15, 20, 15], 
-            backgroundColor: [
-              '#0f172a', // Deep Navy
-              '#3b82f6', // Brand Blue
-              '#d97706', // Warm Amber
-              '#94a3b8'  // Slate Muted Gray
-            ],
-            borderWidth: 2,
-            borderColor: '#ffffff'
-          }]
-        },
-        options: {
-          responsive: true,
-          maintainAspectRatio: false,
-          plugins: {
-            legend: { 
-              position: 'bottom',
-              labels: {
-                font: { family: 'Inter', size: 12 },
-                padding: 14
-              }
-            }
-          }
-        }
-      });
-
-      // =========================================================================
-      // CHART 2: Skill Acquisition Channels (Bar Chart)
-      // EASY EDIT: Update numbers in 'data' array below when your survey finishes!
-      // =========================================================================
-      const ctx2 = document.getElementById('skillsSourceChart').getContext('2d');
-      new Chart(ctx2, {
-        type: 'bar',
-        data: {
-          labels: ['College Classes', 'Internships', 'Online Courses', 'Clubs/Projects'],
-          datasets: [{
-            label: '% of Students Relying On This',
-            // UPDATE THESE 4 NUMBERS FROM YOUR GOOGLE FORM RESULTS:
-            data: [20.25, 45.5,10.25 , 29], 
-            backgroundColor: '#0f172a', // Deep Navy to match headers/branding
-            borderRadius: 6,
-            hoverBackgroundColor: '#3b82f6'
-          }]
-        },
-        options: {
-          responsive: true,
-          maintainAspectRatio: false,
-          scales: {
-            y: { 
-              beginAtZero: true, 
-              max: 100,
-              ticks: {
-                font: { family: 'Inter', size: 11 },
-                callback: function(value) { return value + '%'; }
-              }
-            },
-            x: {
-              ticks: { font: { family: 'Inter', size: 11 } }
-            }
-          },
-          plugins: {
-            legend: { display: false }
-          }
-        }
-      });
-
-    });
-  </script>
-</body>
+<!-- Modular Project Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/script.js"></script>
+  
+  </body>
 </html>
