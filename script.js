@@ -1,7 +1,7 @@
-﻿﻿/* ==========================================================================
+﻿/* ==========================================================================
    Beyond the Degree — script.js
    Handles: mobile nav toggle, active-link highlight, scroll reveal,
-            chart animations (bars + donuts).
+            chart animations (bars + donuts), and populates statistics from data.js.
    ========================================================================== */
 
 (function () {
@@ -50,7 +50,7 @@
     revealEls.forEach((el) => el.classList.add('is-visible'));
   }
 
-  /* ---------- Bar chart animation ---------- */
+  /* ---------- Bar chart animation (CSS charts) ---------- */
   const barFills = document.querySelectorAll('.bar-fill[data-value]');
   if (barFills.length && 'IntersectionObserver' in window) {
     const barObs = new IntersectionObserver(
@@ -71,13 +71,15 @@
     barFills.forEach((el) => (el.style.width = (el.dataset.value || 0) + '%'));
   }
 
-  /* ---------- Donut chart animation ---------- */
+  /* ---------- Donut chart animation (SVG charts) ---------- */
   const donutArcs = document.querySelectorAll('.donut circle.arc');
   donutArcs.forEach((arc) => {
     const r = parseFloat(arc.getAttribute('r'));
-    const c = 2 * Math.PI * r;
-    arc.setAttribute('stroke-dasharray', c.toFixed(2));
-    arc.setAttribute('stroke-dashoffset', c.toFixed(2)); // start hidden
+    if (!isNaN(r) && r > 0) {
+      const c = 2 * Math.PI * r;
+      arc.setAttribute('stroke-dasharray', c.toFixed(2));
+      arc.setAttribute('stroke-dashoffset', c.toFixed(2));
+    }
   });
   if (donutArcs.length && 'IntersectionObserver' in window) {
     const donutObs = new IntersectionObserver(
@@ -86,10 +88,12 @@
           if (entry.isIntersecting) {
             const arc = entry.target;
             const r = parseFloat(arc.getAttribute('r'));
-            const c = 2 * Math.PI * r;
-            const pct = Math.max(0, Math.min(100, parseFloat(arc.dataset.value) || 0));
-            const offset = c * (1 - pct / 100);
-            requestAnimationFrame(() => arc.setAttribute('stroke-dashoffset', offset.toFixed(2)));
+            if (!isNaN(r) && r > 0) {
+              const c = 2 * Math.PI * r;
+              const pct = Math.max(0, Math.min(100, parseFloat(arc.dataset.value) || 0));
+              const offset = c * (1 - pct / 100);
+              requestAnimationFrame(() => arc.setAttribute('stroke-dashoffset', offset.toFixed(2)));
+            }
             donutObs.unobserve(arc);
           }
         });
@@ -99,7 +103,30 @@
     donutArcs.forEach((arc) => donutObs.observe(arc));
   }
 
+  /* ---------- Populate Statistic Cards from data.js ---------- */
+  function populateStatistics() {
+    if (!window.projectData || !window.projectData.statistics) return;
+
+    const stats = window.projectData.statistics;
+    const statElements = document.querySelectorAll('[data-stat]');
+
+    statElements.forEach((element) => {
+      const statKey = element.getAttribute('data-stat');
+      if (stats[statKey] !== undefined) {
+        element.textContent = stats[statKey];
+      }
+    });
+  }
+
   /* ---------- Current year in footer ---------- */
   const y = document.querySelector('[data-year]');
-  if (y) y.textContent = new Date().getFullYear();
+  if (y) y.textContent = String(new Date().getFullYear());
+
+  /* ---------- DOM Ready Initialization ---------- */
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', populateStatistics);
+  } else {
+    populateStatistics();
+  }
+
 })();
